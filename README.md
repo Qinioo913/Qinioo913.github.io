@@ -5,4 +5,5 @@ https://qinioo913.github.io/tracera-website/ and redirects visitors from the
 root address to that project site.
 
 - `robots.txt` — allows crawling and points to the project sitemap
+- `llms.txt` — root-level AI discovery summary; mirrors the project site copy
 - `index.html` — noindex redirect to `/tracera-website/`
